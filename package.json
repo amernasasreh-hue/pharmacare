@@ -1,0 +1,19 @@
+{
+  "name": "pharmacare",
+  "version": "1.0.0",
+  "description": "PharmaCare – Mini Pharmacy Medication Inventory & Dispensing System (Node.js + Express)",
+  "type": "module",
+  "main": "src/app.js",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "seed": "node --no-warnings src/seed.js",
+    "start": "node --no-warnings src/app.js",
+    "test": "node --no-warnings --test tests/*.test.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-session": "^1.18.1"
+  }
+}
